@@ -1,0 +1,6 @@
+{
+  "name": "أكاديمية اقرأ ورتل",
+  "description": "منصة تعليمية متخصصة في تعليم القرآن الكريم وعلوم التجويد عبر فصول مباشرة ومناهج متدرجة بإشراف معلمين مجازين.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
